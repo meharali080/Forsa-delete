@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Delete Account Request – Forsa</title>
+    <meta
+      name="description"
+      content="Submit a request to delete your Forsa account and associated personal data."
+    />
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #dbe3ee;
+        --primary: #0f766e;
+        --primary-hover: #115e59;
+        --danger: #b91c1c;
+        --radius: 14px;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+        color: var(--text);
+        background: var(--bg);
+        line-height: 1.55;
+      }
+
+      .container {
+        max-width: 860px;
+        margin: 32px auto;
+        padding: 0 16px;
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px;
+      }
+
+      h1, h2 {
+        margin: 0 0 12px;
+        line-height: 1.25;
+      }
+
+      h1 { font-size: 1.9rem; }
+      h2 { font-size: 1.2rem; margin-top: 26px; }
+
+      p { margin: 10px 0; color: var(--text); }
+      .muted { color: var(--muted); }
+
+      ul {
+        margin: 10px 0 0;
+        padding-left: 20px;
+      }
+
+      li { margin: 6px 0; }
+
+      .alert {
+        border-left: 4px solid var(--danger);
+        background: #fff5f5;
+        padding: 12px 14px;
+        border-radius: 8px;
+        margin: 14px 0;
+      }
+
+      form {
+        display: grid;
+        gap: 14px;
+        margin-top: 14px;
+      }
+
+      label {
+        font-weight: 600;
+        display: block;
+        margin-bottom: 6px;
+      }
+
+      input, textarea {
+        width: 100%;
+        padding: 11px 12px;
+        border-radius: 10px;
+        border: 1px solid #cbd5e1;
+        font: inherit;
+      }
+
+      textarea { min-height: 100px; resize: vertical; }
+
+      input:focus, textarea:focus {
+        outline: 3px solid rgba(15, 118, 110, 0.2);
+        border-color: var(--primary);
+      }
+
+      button {
+        width: fit-content;
+        border: 0;
+        border-radius: 10px;
+        background: var(--primary);
+        color: #fff;
+        font-weight: 700;
+        padding: 11px 16px;
+        cursor: pointer;
+      }
+
+      button:hover { background: var(--primary-hover); }
+
+      .footer-link {
+        margin-top: 18px;
+        display: inline-block;
+      }
+
+      a { color: #0b4f74; }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Delete Account Request – Forsa</h1>
+        <p class="muted">
+          This page is provided by Forsa to help users request account deletion and understand
+          what data is deleted or retained.
+        </p>
+
+        <h2>How to request deletion</h2>
+        <ul>
+          <li>Fill and submit the form below using your Forsa account email.</li>
+          <li>We may contact you to verify account ownership before processing.</li>
+          <li>After verification, we process deletion and send a confirmation email.</li>
+        </ul>
+
+        <h2>Data deleted when your account is deleted</h2>
+        <ul>
+          <li>Profile details (name, phone number, and account information)</li>
+          <li>In-app messages associated with your account</li>
+          <li>Booking/reservation history linked to your personal account</li>
+        </ul>
+
+        <h2>Data retained and retention period</h2>
+        <ul>
+          <li>
+            Limited transaction and legal-compliance records may be retained for up to 90 days
+            after deletion request completion, where required for security, fraud prevention, or
+            legal obligations.
+          </li>
+          <li>
+            After the retention period, retained records are securely deleted or anonymized.
+          </li>
+        </ul>
+
+        <div class="alert">
+          For urgent requests, email us directly at
+          <a href="mailto:forsaapp.com@gmail.com">forsaapp.com@gmail.com</a>.
+        </div>
+
+        <h2>Deletion request form</h2>
+        <form action="mailto:forsaapp.com@gmail.com" method="post" enctype="text/plain">
+          <div>
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="Full Name" type="text" required />
+          </div>
+
+          <div>
+            <label for="email">Account email</label>
+            <input id="email" name="Account Email" type="email" required />
+          </div>
+
+          <div>
+            <label for="phone">Phone number (optional)</label>
+            <input id="phone" name="Phone Number" type="tel" />
+          </div>
+
+          <div>
+            <label for="details">Additional details (optional)</label>
+            <textarea
+              id="details"
+              name="Additional Details"
+              placeholder="Include your player/parent account context if helpful."
+            ></textarea>
+          </div>
+
+          <button type="submit">Submit Deletion Request</button>
+        </form>
+
+        <a class="footer-link" href="../">Back to Privacy Policy</a>
+      </section>
+    </main>
+  </body>
+</html>
+
